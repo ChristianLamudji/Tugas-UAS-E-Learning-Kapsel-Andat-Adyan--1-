@@ -1,0 +1,6 @@
+import pandas as pd
+import mysql.connector
+import json
+from mysql.connector import Error
+import matplotlib.pyplot as plt # Import untuk visualisasi
+import seaborn as sns          # Import untuk visualisasi yang lebih baik

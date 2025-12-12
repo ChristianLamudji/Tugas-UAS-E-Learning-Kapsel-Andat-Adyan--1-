@@ -1,0 +1,10 @@
+{
+    "mysql": {
+        "host": "localhost",
+        "user": "root",
+        "password": "616047SN", 
+        "database": "student_management_db"
+    },
+    "data_file": "Students Performance Dataset(1).csv",
+    "table_name": "students_performance"
+}
